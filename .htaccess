@@ -1,0 +1,26 @@
+# USTPN site settings for Apache hosting (GoDaddy cPanel, Bluehost).
+
+RewriteEngine On
+
+# Always use https.
+RewriteCond %{HTTPS} !=on
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# Serve /faq, /events and so on from faq.html, events.html.
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}.html -f
+RewriteRule ^([^.]+?)/?$ $1.html [L]
+
+# Unknown addresses go to the home page.
+ErrorDocument 404 /index.html
+
+# Let browsers keep images, video, styles and scripts for a while.
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/png "access plus 1 month"
+  ExpiresByType image/jpeg "access plus 1 month"
+  ExpiresByType video/mp4 "access plus 1 month"
+  ExpiresByType text/css "access plus 1 week"
+  ExpiresByType application/javascript "access plus 1 week"
+  ExpiresByType text/javascript "access plus 1 week"
+</IfModule>
