@@ -65,7 +65,34 @@ The site has no backend. By default the join form builds an email to
 directly instead, set `CONTACT_ENDPOINT` in `js/main.js` to a form service
 URL that accepts a JSON POST.
 
-## Deploying
+## GitHub Pages
+
+The `main` branch is published with GitHub Pages at:
+
+https://kvinothkumar.github.io/ustpn-website/
+
+Every push to `main` redeploys the site within a minute or two. Pages is
+configured in the repository settings under Pages, with the source set to
+"Deploy from a branch", branch `main`, folder `/ (root)`. Two files exist
+for Pages:
+
+- `.nojekyll` tells Pages to serve the files as they are, with no Jekyll
+  processing.
+- `404.html` sends unknown addresses to the home page, matching the Apache
+  `ErrorDocument` rule in `.htaccess`.
+
+Pages serves clean URLs such as `/ustpn-website/events` by looking up
+`events.html`, so links work the same as on Apache. `.htaccess` itself is
+ignored by Pages.
+
+To serve the Pages site at ustpn.org instead of the github.io address, add
+a `CNAME` file containing `ustpn.org` to the repo root, then at the DNS
+host point `ustpn.org` at GitHub's Pages IP addresses and `www` at
+`kvinothkumar.github.io`, and turn on "Enforce HTTPS" in the Pages
+settings. Until then the canonical URLs and sitemap still point at
+ustpn.org.
+
+## Deploying to Apache hosting
 
 Upload the contents of this folder to the web root of any Apache host, such
 as GoDaddy cPanel or Bluehost. `.htaccess` redirects to https, serves clean

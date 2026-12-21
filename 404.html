@@ -7,8 +7,10 @@
   <!-- GitHub Pages serves this for unknown addresses. Send visitors to the
        home page, matching the ErrorDocument rule in .htaccess on Apache. -->
   <script>
-    var base = location.pathname.replace(/\/[^/]*$/, "/");
-    location.replace(base + "index.html");
+    // Collapse leading slashes so the target is always a same-origin path
+    // and never a protocol-relative address like //other-host/.
+    var dir = location.pathname.replace(/^\/+/, "").replace(/[^/]*$/, "");
+    location.replace("/" + dir + "index.html");
   </script>
   <meta http-equiv="refresh" content="0; url=./index.html">
 </head>
