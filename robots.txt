@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ustpn.org/sitemap.xml
+Sitemap: https://www.ustpn.org/sitemap.xml

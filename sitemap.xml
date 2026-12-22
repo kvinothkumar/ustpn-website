@@ -1,37 +1,37 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://ustpn.org/</loc>
+    <loc>https://www.ustpn.org/</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://ustpn.org/events</loc>
+    <loc>https://www.ustpn.org/events</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://ustpn.org/chapters</loc>
+    <loc>https://www.ustpn.org/chapters</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://ustpn.org/faq</loc>
+    <loc>https://www.ustpn.org/faq</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://ustpn.org/contact</loc>
+    <loc>https://www.ustpn.org/contact</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://ustpn.org/tech</loc>
+    <loc>https://www.ustpn.org/tech</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://ustpn.org/sponsor</loc>
+    <loc>https://www.ustpn.org/sponsor</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
   </url>
