@@ -53,7 +53,7 @@ document.querySelectorAll("a[data-interest]").forEach((link) => {
 
 // Other pages link here as index.html?interest=events#join to preselect a
 // form option.
-const INTEREST_SHORTCUTS = { events: "Events and workshops", chapter: "Starting a chapter", sponsor: "Sponsoring USTPN", tech: "Suggesting a tech link" };
+const INTEREST_SHORTCUTS = { events: "Events and workshops", chapter: "Starting a chapter", sponsor: "Sponsoring USTPN", partner: "Partnering with USTPN", tech: "Suggesting a tech link" };
 const wanted = INTEREST_SHORTCUTS[new URLSearchParams(window.location.search).get("interest")];
 const interestSelect = document.getElementById("interest");
 if (wanted && interestSelect) interestSelect.value = wanted;
