@@ -1658,3 +1658,69 @@ body::before {
 .tech-intro .button + .button {
   margin-left: 0.6rem;
 }
+
+/* ---------- Community partners: centred cards ---------- */
+
+.partners .section-head {
+  max-width: 44rem;
+  margin-inline: auto;
+  text-align: center;
+}
+
+.partners .section-head p {
+  margin-inline: auto;
+}
+
+.partner-list {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 24rem));
+  justify-content: center;
+  gap: 2rem;
+}
+
+.partner-list li {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 1.5rem 1.75rem 2rem;
+  text-align: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.partner-list li:hover,
+.partner-list li:focus-within {
+  transform: translateY(-4px);
+  box-shadow: 0 22px 48px -22px rgb(11 47 107 / 0.45);
+}
+
+.partner-list .partner-logo {
+  width: 100%;
+  height: 10.5rem;
+  margin-bottom: 1.5rem;
+  padding: 1.25rem;
+}
+
+.partner-list .partner-logo-dark img {
+  max-height: 4.5rem;
+}
+
+.partner-list a {
+  max-width: 17rem;
+  text-wrap: balance;
+}
+
+.partner-list li > span:last-child {
+  max-width: 19rem;
+  margin-top: 0.6rem;
+  text-wrap: balance;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .partner-list li {
+    transition: none;
+  }
+
+  .partner-list li:hover,
+  .partner-list li:focus-within {
+    transform: none;
+  }
+}
