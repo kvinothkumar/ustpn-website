@@ -1661,19 +1661,7 @@ body::before {
 
 /* ---------- Community partners: centred cards ---------- */
 
-.partners .section-head {
-  max-width: 44rem;
-  margin-inline: auto;
-  text-align: center;
-}
-
-.partners .section-head p {
-  margin-inline: auto;
-}
-
 .partner-list {
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 24rem));
-  justify-content: center;
   gap: 2rem;
 }
 
