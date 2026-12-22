@@ -76,14 +76,15 @@ configured in the repository settings under Pages, with the source set to
 "Deploy from a branch", branch `main`, folder `/ (root)`. Two files exist
 for Pages:
 
-- `.nojekyll` tells Pages to serve the files as they are, with no Jekyll
-  processing.
+- `_config.yml` lists the files Pages must not publish: `README.md`,
+  `tools/`, `.htaccess` and `.gitignore`. The pages themselves have no
+  front matter, so Pages copies them unchanged.
 - `404.html` sends unknown addresses to the home page, matching the Apache
   `ErrorDocument` rule in `.htaccess`.
 
 Pages serves clean URLs such as `/ustpn-website/events` by looking up
-`events.html`, so links work the same as on Apache. `.htaccess` itself is
-ignored by Pages.
+`events.html`, so links work the same as on Apache. `.htaccess` is not
+published or used by Pages.
 
 To serve the Pages site at ustpn.org instead of the github.io address, add
 a `CNAME` file containing `ustpn.org` to the repo root, then at the DNS

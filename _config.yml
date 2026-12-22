@@ -1,0 +1,10 @@
+# GitHub Pages build settings.
+# The site is plain HTML, CSS and JS. This file exists only to keep files
+# that are not part of the public site from being published.
+include: []
+exclude:
+  - README.md
+  - tools
+  - .htaccess
+  - .gitignore
+  - _config.yml
